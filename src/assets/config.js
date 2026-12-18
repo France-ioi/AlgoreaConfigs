@@ -28,6 +28,7 @@ window.appConfig = {
     enableNotifications: true,
     enableForum: true,
     hideTaskTabs: [ 'progress' ],
+    showGroupAccessTab: true
   },
 
   descriptionContentSecurityPolicy: {
