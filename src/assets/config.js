@@ -29,7 +29,8 @@ window.appConfig = {
   theme: 'default',
   featureFlags: {
     enableNotifications: true,
-    hideTaskTabs: []
+    hideTaskTabs: [],
+    showGroupAccessTab: true
   },
 
   descriptionContentSecurityPolicy: {
