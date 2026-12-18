@@ -29,6 +29,7 @@ window.appConfig = {
   itemPlatformId: 'algorea_backend',
 
   featureFlags: {
+    showGroupAccessTab: true
 
   },
 
