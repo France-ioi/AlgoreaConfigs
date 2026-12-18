@@ -31,6 +31,7 @@ window.appConfig = {
 
   featureFlags: {
     hideTaskTabs: [ 'alg-chapter-progress' ],
+    showGroupAccessTab: true
   },
 
   descriptionContentSecurityPolicy: {
